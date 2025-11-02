@@ -1,7 +1,5 @@
-# Tauri + React + Typescript
+# Tauri + React + Typescript framework for Rust based competitive sudoku idea 
 
-This template should help get you started developing with Tauri, React and Typescript in Vite.
+making a front end for the sudoku project. fantastic learning opportunity to do some typescript using react. 
 
-## Recommended IDE Setup
-
-- [VS Code](https://code.visualstudio.com/) + [Tauri](https://marketplace.visualstudio.com/items?itemName=tauri-apps.tauri-vscode) + [rust-analyzer](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer)
+going to play around with this while i work on the rust back end then probably import that here and clean up. 
