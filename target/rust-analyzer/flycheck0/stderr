@@ -1,0 +1,28 @@
+   0.205931500s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="sudokuapp_lib"}: cargo::core::compiler::fingerprint: stale: missing "/Users/matthewscargill/sudokuapp/src-tauri/tauri.conf.json"
+   0.228500583s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="sudokuapp_lib"}: cargo::core::compiler::fingerprint: fingerprint dirty for sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri)/Check { test: false }/TargetInner { ..: lib_target("sudokuapp_lib", ["staticlib", "cdylib", "rlib"], "/Users/matthewscargill/Desktop/compsudokuapp/src-tauri/src/lib.rs", Edition2021) }
+   0.228543166s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="sudokuapp_lib"}: cargo::core::compiler::fingerprint:     dirty: UnitDependencyInfoChanged { old_name: "build_script_build", old_fingerprint: 7637757199164778078, new_name: "build_script_build", new_fingerprint: 13123732483939664836 }
+   0.234646000s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="build-script-build"}: cargo::core::compiler::fingerprint: fingerprint dirty for sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri)/RunCustomBuild/TargetInner { ..: custom_build_target("build-script-build", "/Users/matthewscargill/Desktop/compsudokuapp/src-tauri/build.rs", Edition2021) }
+   0.234658916s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="build-script-build"}: cargo::core::compiler::fingerprint:     dirty: RerunIfChangedOutputPathsChanged { old: ["tauri.conf.json", "capabilities"], new: ["/Users/matthewscargill/sudokuapp/src-tauri/tauri.conf.json", "capabilities"] }
+   0.292256166s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="sudokuapp_lib"}: cargo::core::compiler::fingerprint: fingerprint dirty for sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri)/Check { test: true }/TargetInner { ..: lib_target("sudokuapp_lib", ["staticlib", "cdylib", "rlib"], "/Users/matthewscargill/Desktop/compsudokuapp/src-tauri/src/lib.rs", Edition2021) }
+   0.292270916s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="sudokuapp_lib"}: cargo::core::compiler::fingerprint:     dirty: UnitDependencyInfoChanged { old_name: "build_script_build", old_fingerprint: 7637757199164778078, new_name: "build_script_build", new_fingerprint: 13123732483939664836 }
+   0.293217958s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="sudokuapp"}: cargo::core::compiler::fingerprint: fingerprint dirty for sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri)/Check { test: false }/TargetInner { name: "sudokuapp", doc: true, ..: with_path("/Users/matthewscargill/Desktop/compsudokuapp/src-tauri/src/main.rs", Edition2021) }
+   0.293223500s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="sudokuapp"}: cargo::core::compiler::fingerprint:     dirty: UnitDependencyInfoChanged { old_name: "sudokuapp_lib", old_fingerprint: 12906015672574485975, new_name: "sudokuapp_lib", new_fingerprint: 8595086724626728297 }
+   0.293969041s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="sudokuapp"}: cargo::core::compiler::fingerprint: fingerprint dirty for sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri)/Check { test: true }/TargetInner { name: "sudokuapp", doc: true, ..: with_path("/Users/matthewscargill/Desktop/compsudokuapp/src-tauri/src/main.rs", Edition2021) }
+   0.293976500s  INFO prepare_target{force=false package_id=sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri) target="sudokuapp"}: cargo::core::compiler::fingerprint:     dirty: UnitDependencyInfoChanged { old_name: "sudokuapp_lib", old_fingerprint: 12906015672574485975, new_name: "sudokuapp_lib", new_fingerprint: 8595086724626728297 }
+   Compiling sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri)
+error: failed to run custom build command for `sudokuapp v0.1.0 (/Users/matthewscargill/Desktop/compsudokuapp/src-tauri)`
+note: To improve backtraces for build dependencies, set the CARGO_PROFILE_DEV_BUILD_OVERRIDE_DEBUG=true environment variable to enable debug information generation.
+
+Caused by:
+  process didn't exit successfully: `/Users/matthewscargill/Desktop/compsudokuapp/src-tauri/target/debug/build/sudokuapp-985d29e3f29cd722/build-script-build` (exit status: 1)
+  --- stdout
+  cargo:rerun-if-env-changed=TAURI_CONFIG
+  cargo:rustc-check-cfg=cfg(desktop)
+  cargo:rustc-cfg=desktop
+  cargo:rustc-check-cfg=cfg(mobile)
+  cargo:rerun-if-changed=/Users/matthewscargill/Desktop/compsudokuapp/src-tauri/tauri.conf.json
+  cargo:rustc-env=TAURI_ANDROID_PACKAGE_NAME_APP_NAME=app
+  cargo:rustc-env=TAURI_ANDROID_PACKAGE_NAME_PREFIX=compsudoku
+  cargo:rustc-check-cfg=cfg(dev)
+  cargo:rustc-cfg=dev
+  failed to read plugin permissions: failed to read file '/Users/matthewscargill/sudokuapp/src-tauri/target/debug/build/tauri-dcb7339c01c3d77c/out/permissions/app/autogenerated/commands/app_hide.toml': No such file or directory (os error 2)
